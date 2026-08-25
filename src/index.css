@@ -61,4 +61,16 @@ h1 { max-width: 720px; margin: 24px 0; font-size: clamp(3.6rem, 8vw, 7.5rem); li
 .footer h2 { max-width: 600px; margin: 0; font-size: clamp(2.6rem, 6vw, 6rem); letter-spacing: -.08em; line-height: .92; }
 .footer-meta { display: flex; gap: 20px; align-items: end; color: var(--muted); font-size: .9rem; }
 @media (max-width: 800px) { .nav, .hero, .section-shell, .footer { width: min(100% - 28px, 620px); } .nav-links { display: none; } .hero { grid-template-columns: 1fr; min-height: auto; padding: 70px 0 40px; } .hero-scene { height: 390px; } .featured-card, .about-grid, .skills-grid { grid-template-columns: 1fr; } .project-grid { grid-template-columns: 1fr; } .section-shell { padding: 68px 0; } .section-heading, .footer-content { align-items: start; flex-direction: column; } .skill-list { grid-template-columns: 1fr; } h1 { font-size: clamp(3.8rem, 17vw, 6rem); } }
+.hire-section { display: grid; grid-template-columns: .85fr 1.15fr; gap: 70px; padding: 34px; border: 1px solid var(--line); border-radius: 28px; background: var(--surface); }
+.hire-intro h2 { margin: 18px 0 14px; max-width: 480px; font-size: clamp(2.6rem, 5vw, 5rem); line-height: .96; letter-spacing: -.07em; }
+.hire-intro p { max-width: 400px; color: var(--muted); line-height: 1.7; }
+.hire-form { display: flex; flex-direction: column; gap: 18px; }
+.hire-form label { display: flex; flex-direction: column; gap: 8px; color: var(--muted); font: .78rem monospace; letter-spacing: .04em; }
+.hire-form input, .hire-form textarea { width: 100%; border: 1px solid var(--line); border-radius: 12px; padding: 14px; background: var(--bg); color: var(--text); font: 1rem Inter, sans-serif; outline: none; }
+.hire-form textarea { min-height: 130px; resize: vertical; }
+.hire-form input:focus, .hire-form textarea:focus { border-color: var(--violet); box-shadow: 0 0 0 3px color-mix(in srgb, var(--violet) 18%, transparent); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.form-footer { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.form-status { color: var(--muted); font-size: .8rem; }
+@media (max-width: 800px) { .hire-section { grid-template-columns: 1fr; gap: 28px; padding: 22px; } .form-row { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }

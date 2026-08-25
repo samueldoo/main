@@ -6,6 +6,7 @@ import Project from "./components/Project";
 import About from "./components/About";
 import Skills from "./components/Skills";
 import Works from "./components/Works";
+import HireMe from "./components/HireMe";
 import Footer from "./components/Footer";
 import "./index.css";
 
@@ -20,13 +21,12 @@ function App() {
       <main>
         <Header />
         <AnimatePresence mode="wait">
-          <motion.section id="featured" className="section-shell" variants={sectionMotion} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.15 }}>
-            <Project />
-          </motion.section>
+          <motion.section id="featured" className="section-shell" variants={sectionMotion} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.15 }}><Project /></motion.section>
         </AnimatePresence>
         <motion.section id="about" className="section-shell" variants={sectionMotion} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.12 }}><About /></motion.section>
         <motion.section id="skills" className="section-shell" variants={sectionMotion} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.12 }}><Skills /></motion.section>
         <motion.section id="projects" className="section-shell" variants={sectionMotion} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.12 }}><Works /></motion.section>
+        <motion.section className="section-shell" variants={sectionMotion} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.12 }}><HireMe /></motion.section>
       </main>
       <Footer />
     </div>
