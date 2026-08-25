@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
+import { FiArrowUpRight } from "react-icons/fi";
 
 const email = "alademehinsamuel@gmail.com";
 
@@ -31,7 +32,7 @@ export default function HireMe() {
           <label>Your email<input type="email" name="email" required placeholder="jane@company.com" /></label>
         </div>
         <div className="form-footer">
-          <button className="button button-primary" type="submit">Send enquiry <span aria-hidden="true">↗</span></button>
+          <button className="button button-primary" type="submit">Send enquiry <FiArrowUpRight aria-hidden="true" /></button>
           {sent && <span className="form-status" role="status">Opening a secure handoff to my inbox…</span>}
         </div>
       </motion.form>
